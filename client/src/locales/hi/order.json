@@ -1,0 +1,23 @@
+{
+  "order_details": "ऑर्डर विवरण",
+  "order_id": "ऑर्डर आईडी",
+  "quantity": "मात्रा",
+  "total": "कुल",
+  "order_note": "ऑर्डर नोट",
+  "payment_mode": "भुगतान मोड",
+  "delivery_mode": "डिलीवरी मोड",
+  "upi": "UPI",
+  "bank_transfer": "बैंक ट्रांसफर",
+  "cash": "नकद",
+  "pending": "लंबित",
+  "confirmed": "पुष्टि",
+  "dispatched": "भेजा गया",
+  "delivered": "वितरित",
+  "cancelled": "रद्द",
+  "rejected": "अस्वीकृत",
+  "confirm_order": "ऑर्डर पुष्टि",
+  "cancel_order": "ऑर्डर रद्द",
+  "no_orders": "कोई ऑर्डर नहीं",
+  "order_placed": "ऑर्डर सफल!",
+  "status_updated": "स्थिति अपडेट"
+}

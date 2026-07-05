@@ -1,0 +1,23 @@
+{
+  "order_details": "ஆர்டர் விவரங்கள்",
+  "order_id": "ஆர்டர் எண்",
+  "quantity": "அளவு",
+  "total": "மொத்தம்",
+  "order_note": "ஆர்டர் குறிப்பு",
+  "payment_mode": "பணம் செலுத்தும் முறை",
+  "delivery_mode": "டெலிவரி முறை",
+  "upi": "UPI",
+  "bank_transfer": "வங்கி பரிமாற்றம்",
+  "cash": "ரொக்கம்",
+  "pending": "நிலுவையில்",
+  "confirmed": "உறுதிப்படுத்தப்பட்டது",
+  "dispatched": "அனுப்பப்பட்டது",
+  "delivered": "வழங்கப்பட்டது",
+  "cancelled": "ரத்து",
+  "rejected": "நிராகரிக்கப்பட்டது",
+  "confirm_order": "ஆர்டரை உறுதிப்படுத்து",
+  "cancel_order": "ஆர்டரை ரத்து செய்",
+  "no_orders": "ஆர்டர்கள் இல்லை",
+  "order_placed": "ஆர்டர் வெற்றி!",
+  "status_updated": "நிலை புதுப்பிக்கப்பட்டது"
+}

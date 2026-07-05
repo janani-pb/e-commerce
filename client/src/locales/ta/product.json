@@ -1,0 +1,20 @@
+{
+  "product_details": "பொருள் விவரங்கள்",
+  "specifications": "விவரக்குறிப்புகள்",
+  "delivery_options": "டெலிவரி விருப்பங்கள்",
+  "pickup": "நேரில் எடுத்துச்செல்",
+  "courier": "கொரியர்",
+  "transport": "போக்குவரத்து",
+  "seller_info": "விற்பனையாளர் தகவல்",
+  "add_title": "பொருள் தலைப்பு",
+  "add_description": "விளக்கம்",
+  "add_price": "விலை (₹)",
+  "add_unit": "அலகு",
+  "add_moq": "குறைந்தபட்ச ஆர்டர்",
+  "add_stock": "கையிருப்பு",
+  "add_images": "படங்கள் (5 வரை)",
+  "post_product": "பொருளை பதிவிடு",
+  "update_product": "பொருளை புதுப்பி",
+  "views": "பார்வைகள்",
+  "delete_confirm": "நிச்சயமாக நீக்க விரும்புகிறீர்களா?"
+}

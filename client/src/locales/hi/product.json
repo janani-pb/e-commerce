@@ -1,0 +1,20 @@
+{
+  "product_details": "उत्पाद विवरण",
+  "specifications": "विनिर्देश",
+  "delivery_options": "डिलीवरी विकल्प",
+  "pickup": "पिकअप",
+  "courier": "कूरियर",
+  "transport": "ट्रांसपोर्ट",
+  "seller_info": "विक्रेता जानकारी",
+  "add_title": "उत्पाद शीर्षक",
+  "add_description": "विवरण",
+  "add_price": "कीमत (₹)",
+  "add_unit": "इकाई",
+  "add_moq": "न्यूनतम ऑर्डर",
+  "add_stock": "उपलब्ध स्टॉक",
+  "add_images": "चित्र (5 तक)",
+  "post_product": "उत्पाद पोस्ट करें",
+  "update_product": "उत्पाद अपडेट",
+  "views": "व्यूज",
+  "delete_confirm": "क्या आप इसे हटाना चाहते हैं?"
+}

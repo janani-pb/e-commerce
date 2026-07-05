@@ -1,0 +1,17 @@
+{
+  "new_arrivals": "புதிய வரவுகள்",
+  "trending": "பிரபலமான",
+  "near_you": "உங்கள் அருகில்",
+  "all_products": "அனைத்து பொருட்கள்",
+  "filter_by": "வடிகட்டு",
+  "price_range": "விலை வரம்பு",
+  "min_price": "குறைந்தபட்ச விலை",
+  "max_price": "அதிகபட்ச விலை",
+  "sort_newest": "புதியவை முதலில்",
+  "sort_price_low": "விலை: குறைவு முதல் அதிகம்",
+  "sort_price_high": "விலை: அதிகம் முதல் குறைவு",
+  "sort_popular": "மிகவும் பிரபலமான",
+  "within_km": "{{distance}} கி.மீ. உள்ளே",
+  "empty_feed": "இன்னும் புதிய வரவுகள் இல்லை!",
+  "posted_ago": "{{time}} முன்"
+}
